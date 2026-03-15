@@ -1,0 +1,10 @@
+
+{
+"name": "System Dashboard",
+"short_name": "SystemApp",
+"start_url": "index.html",
+"display": "standalone",
+"background_color": "#1e1e2a",
+"description": "DID system tracker",
+"icons": []
+}
